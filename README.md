@@ -1,16 +1,24 @@
-## Hi there 👋
+# Fakeha Tul Jannat — WordPress Website Designer
 
-<!--
-**fakeha01/fakeha01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Fakeha Tul Jannat, a WordPress website designer based in Multan, Pakistan. I design modern, responsive business websites, e-commerce stores and landing pages in WordPress and Elementor, and I work online with clients from every country.
 
-Here are some ideas to get you started:
+**Portfolio:** https://fakeha-website-designer.vercel.app/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+- [By Dejaa](https://bydejaa.com/) — jewellery e-commerce website
+- [Aven](https://aven-kdr.pages.dev/) — Portuguese language coloring-pages website for a client
+- [Calculadora Alicia](https://calculador-alicia.com/) — Spanish maths tool website for a client
+- [Dubai Furniture](https://dubai-furniture.pages.dev/) — Arabic furniture business website
+- [Ali Gym](https://ali-gym.netlify.app/) — gym website
+- [Urban Estates](https://urbanestates.netlify.app/) — real estate website
+- [Anjali Makeover](https://anjali-makeup.netlify.app/) — makeup artist website
+
+## Contact
+
+Price depends on the site. WhatsApp me at +92 306 6591282 to discuss your project and price.
+
+- WhatsApp: https://wa.me/923066591282
+- Email: fakeha689@gmail.com
+- LinkedIn: https://www.linkedin.com/in/fakeha-website-designer/
+- Facebook: https://www.facebook.com/profile.php?id=61585600083520
